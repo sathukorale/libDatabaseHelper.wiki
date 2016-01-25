@@ -8,7 +8,7 @@ Getting data from the database could not be much easier. You do not have to deal
 
 Speaking of Windows Forms, now with libDatbaseHelper, you do not have to go around creating windows forms from scratch (even though you could), for editing _DatabaseEntities_. That is what _DatabaseEntityFormGenerator_ executable is for. Let _DatabaseEntityFormGenerator_ genrate all the forms you need for all the _DatabaseEntities_ you have.
 
-Like said before, the general idea is to make, dealing with databases much easier and friendlier. So with this library you can get a running database driven application is minutes.
+Like said before, the general idea is to make, dealing with databases much easier and friendlier. So with this library you can get a running, database driven application in minutes.
 
 However there some limitations, and might even be more. So please go through the list I have identified and decide whether this is the best approach for your application.
 * For the moment the only database supported is SQL CE. A MySQL compatible version is on the way and will be introduced in the next couple of weeks.
