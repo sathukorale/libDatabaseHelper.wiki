@@ -1,4 +1,4 @@
-Welcome to the libDatabaseHelper wiki!
+#Welcome to the libDatabaseHelper wiki!
 
 A WORK IN PROGRESD... 
 
