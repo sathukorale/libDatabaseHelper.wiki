@@ -15,4 +15,4 @@ However there some limitations, and might even be more. So please go through the
 * As of the current implementation, all of the tables should have a primary key.
 * The library depends heavy on .NET's reflection, so this is not going to be the most performance driven application.
 * To provide maximum compatibility, the library is built on .NET 3.5.
-* The current version or most likely all of the future versions will not support Mono, since the package _System.Data.SqlServerCe_ is unavailable under Mono.
+* The current version or most likely all of the future versions will not support Mono, since the package _System.Data.SqlServerCe_, a vital part of the library, is unavailable under Mono.
