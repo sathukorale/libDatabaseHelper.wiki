@@ -6,7 +6,7 @@ Have ever felt the need for data storing, hence databases, when developing a sma
 
 Getting data from the database could not be much easier. You do not have to deal with DataReaders anymore. Ask from the _DatabaseManager_ or _UniversalDataModel_ for an entity with filters of your choosing, and you shall receive (everything in the form of objects - _DatabaseEntities_). You could do the same with filling into a DataGridView, DataTable or even a Form/Control.
 
-Speaking of Windows Forms, now with libDatbaseHelper, you do not have to go around creating windows forms from scratch (even though you could), for editing _DatabaseEntities_. That is what _DatabaseEntityFormGenerator_ executable is for. Let _DatabaseEntityFormGenerator_ genrate all the forms you need for all the _DatabaseEntities_ you have.
+Speaking of Windows Forms, now with libDatbaseHelper, you do not have to go around creating windows forms from scratch (even though you could), for editing _DatabaseEntities_. That is what _DatabaseEntityFormGenerator_ executable is for. Let _DatabaseEntityFormGenerator_ generate all the forms you need for all the _DatabaseEntity_ types you have.
 
 Like said before, the general idea is to make, dealing with databases much easier and friendlier. So with this library you can get a running, database driven application in minutes.
 
