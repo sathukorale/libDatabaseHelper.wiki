@@ -1,4 +1,4 @@
-* [Getting to Know libDatabaseHelper](https://github.com/sathukorale/libDatabaseHelper/wiki/Getting-to-Know-libDatabaseHelper)
+* [Home - Getting to Know libDatabaseHelper](https://github.com/sathukorale/libDatabaseHelper/wiki)
 * [Working with libDatabaseHelper](https://github.com/sathukorale/libDatabaseHelper/wiki/Working-with-libDatabaseHelper)
 * Detailing Implementation
   * [Current Implementations](https://github.com/sathukorale/libDatabaseHelper/wiki/Detailing-Current-Implementation)
