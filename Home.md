@@ -1,6 +1,6 @@
-#Getting to Know libDatabaseHelper
+# Getting to Know libDatabaseHelper
 
-###Introduction
+### Introduction
 
 When developing a small scale applications, have you ever needed to access databases, but just did not want to, just because you remember how difficult, tedious and time-consuming it can be. Well not you don't have to. This library was designed and written with the intent of making, the manipulation of databases, tables and records, much easier. No one should have to write the same or similar code over an over again, even for different entity/table types within a database. So we have isolated and put that tedious task of having to deal with databases, tables and fields into a library;. All you have to do is write a class that is extended by _DatabaseEntity_ and another couple of lines, and voila you have a table to store and retrieve data. 
 
